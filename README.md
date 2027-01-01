@@ -17,7 +17,7 @@ The four repositories are independent releases from one research programme; thei
 
 | Repository | What it is | Status |
 |---|---|---|
-| [agent-lessons](https://github.com/ON9z/hoh-lun-ong-gow) | Failure modes and engineering practices for long-horizon AI agent collaboration: 32 guidelines, an installer, and a commit hook | active, v1.7.1 |
+| [agent-lessons](https://github.com/ON9z/hoh-lun-ong-gow) | Failure modes and engineering practices for long-horizon AI agent collaboration: 32 guidelines, an installer, and a commit hook | active, v1.7.2 |
 
 ## Archived
 
