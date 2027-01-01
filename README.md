@@ -2,11 +2,11 @@
 
 Independent researcher. I work on LLM agents and evaluation methodology for financial and retrieval tasks. I publish what I ran, including negative results, as versioned packages with a manifest and a verifier.
 
-## Research releases (v0.2.2, 2027-01-01)
+## Research releases (2027-01-01)
 
 | Repository | What it is | Status |
 |---|---|---|
-| [FinAgent](https://github.com/ON9z/finagent-paper-release) | Paper-trading research prototype for Chinese markets and a 28-claim conclusions ledger | v0.2.2, errata only |
+| [FinAgent](https://github.com/ON9z/finagent-paper-release) | Paper-trading research prototype for Chinese markets and a 28-claim conclusions ledger | v0.2.3, errata only |
 | [RAG Evaluation](https://github.com/ON9z/rag-evaluation-release) | A small RAG evaluation: retrieval coverage does not guarantee a correct answer | v0.2.2, errata only |
 | [Factor Falsification](https://github.com/ON9z/factor-falsification-release) | Ten-gate validation of 42 pre-specified A-share factor cells: 0 survivors | v0.2.2, errata only |
 | [PandaAI Mining](https://github.com/ON9z/pandaai-mining-release) | PandaAI factor-mining notes: five-factor pool, no alpha claim | v0.2.2, errata only |
